@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%233B82F6'/><path d='M30 70 L50 30 L70 70' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta -->
+    <title>IntelliVoice AI — Multilingual Conversational Intelligence</title>
+    <meta name="description" content="End-to-end AI platform for Kannada, Hindi, English and code-mixed voice. ASR → LLM → Structured Extractor → TTS. Built for healthcare and financial services in India." />
+    <meta name="keywords" content="multilingual ASR, Kannada AI, Hindi speech recognition, conversational AI, healthcare AI, financial AI, IntelliVoice" />
+    <meta name="author" content="IntelliVoice AI" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="IntelliVoice AI — Multilingual Conversational Intelligence" />
+    <meta property="og:description" content="Real-time multilingual voice AI. Kannada, Hindi, English and code-mixed. For healthcare & finance." />
+    <meta property="og:url" content="https://intellivoice.ai" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="IntelliVoice AI" />
+    <meta name="twitter:description" content="Multilingual conversational AI for India — ASR, LLM, Extractor, TTS." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <style>
+      #root-loader {
+        position: fixed; inset: 0;
+        background: #0b1220;
+        display: flex; align-items: center; justify-content: center;
+        z-index: 9999;
+        transition: opacity 0.4s ease;
+      }
+      #root-loader.fade { opacity: 0; pointer-events: none; }
+      .loader-logo {
+        width: 48px; height: 48px;
+        background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+        border-radius: 12px;
+        display: flex; align-items: center; justify-content: center;
+        animation: pulse-load 1.2s ease-in-out infinite;
+      }
+      @keyframes pulse-load {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(0.92); opacity: 0.7; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root-loader">
+      <div class="loader-logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M7 17L12 7L17 17" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M9 13H15" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      window.addEventListener('load', () => {
+        setTimeout(() => {
+          const loader = document.getElementById('root-loader')
+          if (loader) {
+            loader.classList.add('fade')
+            setTimeout(() => loader.remove(), 400)
+          }
+        }, 300)
+      })
+    </script>
+  </body>
+</html>
